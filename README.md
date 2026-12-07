@@ -11,9 +11,11 @@ Ce portfolio regroupe une sélection de projets personnels illustrant ma capacit
 Mon approche repose sur un fil conducteur simple : **besoin métier → données → KPI → reporting/tableaux de bord → décision**. Chaque projet vise à répondre à une question business concrète, à structurer les données nécessaires, à définir les indicateurs pertinents, puis à produire des livrables (dashboards, rapports) qui éclairent la prise de décision.
 
 Les projets présentés couvrent trois axes complémentaires :
-- **Intelligence décisionnelle** (Public Investment Intelligence) : priorisation et pilotage d'un portefeuille d'investissements publics.
-- **Analyse de performance** (BIP Insights) : suivi et analyse des tendances d'un système de gestion de projets publics.
-- **Suivi-évaluation** (Development Programme M&E) : mesure de l'avancement, des résultats et de l'impact d'un programme de développement.
+- **Intelligence décisionnelle** (Public Investment Intelligence) : Pilotage financier et priorisation d'un portefeuille d'investissements publics : analyse de la performance, arbitrage budgétaire et suivi des risques (dashboard Power BI, rapport d'analyse).
+
+- **Analyse de performance** (BIP Insights) : Suivi de la performance et analyse des écarts d'un système de gestion de projets publics : identification des tendances, alertes sur les dérives et appui à la décision (dashboard Power BI, rapport d'analyse des écarts).
+
+- **Suivi-évaluation** (Development Programme M&E) : Suivi-évaluation et mesure de la performance d'un programme de développement : analyse des écarts objectifs/résultats, évaluation de l'impact et recommandations correctives (dashboard de suivi, rapport d'évaluation).
 
 > **Note :** les données utilisées sont des échantillons anonymisés ou des données de démonstration, conformes aux règles de confidentialité.
 
