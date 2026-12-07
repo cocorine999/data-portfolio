@@ -57,14 +57,14 @@ Concevoir une solution d'intelligence décisionnelle qui consolide les données 
 - **Synthèse décideur** (`reports/synthese_decideur.pdf`) : 1 page, messages clés et actions prioritaires.
 
 ## Structure du dossier
-01-public-investment-intelligence/
-├── README.md
-├── data/ ← échantillons / script de génération
-├── sql/ ← requêtes SQL (calcul des KPI)
-├── notebooks/ ← analyse Python / Jupyter
-├── dashboard/ ← captures Power BI + lien vers version publiée
-├── reports/ ← rapports PDF / Word
-└── docs/ ← dictionnaire de données, méthodologie
+- 📁 **01-public-investment-intelligence/** *(dossier parent)*
+  - 📄 [README.md](./README.md)
+  - 📁 [data/](./data/)
+  - 📁 [sql/](./sql/)
+  - 📁 [notebooks/](./notebooks/)
+  - 📁 [dashboard/](./dashboard/) — captures + lien vers le dashboard Power BI interactif
+  - 📁 [reports/](./reports/) — rapports PDF/Word (analyse détaillée, bilans)
+  - 📁 [docs/](./docs/) — dictionnaire de données, méthodologie, KPI
 
 ## Limites & prochaines étapes
 
