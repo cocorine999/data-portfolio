@@ -67,7 +67,26 @@ Concevoir une solution d'analyse et de pilotage de la performance du BIP à part
 ```
 - [data/](./data/) — échantillons / script de génération
 - [sql/](./sql/) — requêtes SQL
-- [dashboard/](./dashboard/) — captures Power BI
+- [dashboard/](./dashboard/) — captures Power BII
+- 📁 [data/](./data/) — échantillons / script de génération
+- 📁 [data/](./data/) — échantillons / script de génération
+- 📁 [sql/](./sql/) — requêtes SQL (extraction, calcul des KPI)
+- 📁 [notebooks/](./notebooks/) — analyse Python / Jupyter
+- 📁 [dashboard/](./dashboard/) — captures Power BI + lien version publiée
+- 📁 [reports/](./reports/) — rapports PDF / Word
+- 📁 [docs/](./docs/) — dictionnaire de données, méthodologie
+
+## Structure du dossier
+
+- 📁 **02-bip-insights/** *(dossier parent)*
+  - 📄 [README.md](./README.md)
+  - 📁 [data/](./data/) — échantillons / script de génération
+  - 📁 [sql/](./sql/) — requêtes SQL (extraction, calcul des KPI)
+  - 📁 [notebooks/](./notebooks/) — analyse Python / Jupyter
+  - 📁 [dashboard/](./dashboard/) — captures Power BI + lien version publiée
+  - 📁 [reports/](./reports/) — rapports PDF / Word
+  - 📁 [docs/](./docs/) — dictionnaire de données, méthodologie
+ 
 ## Limites & prochaines étapes
 
 - **Limites** : données de démonstration, périmètre limité à une période de 12 mois.
