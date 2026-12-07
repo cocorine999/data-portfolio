@@ -65,7 +65,9 @@ Concevoir une solution d'analyse et de pilotage de la performance du BIP à part
 ├── reports/               ← rapports PDF / Word
 └── docs/                  ← dictionnaire de données, méthodologie
 ```
-
+- [data/](./data/) — échantillons / script de génération
+- [sql/](./sql/) — requêtes SQL
+- [dashboard/](./dashboard/) — captures Power BI
 ## Limites & prochaines étapes
 
 - **Limites** : données de démonstration, périmètre limité à une période de 12 mois.
