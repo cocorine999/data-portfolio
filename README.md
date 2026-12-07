@@ -15,17 +15,6 @@ Les projets présentés couvrent trois axes complémentaires :
 - **Analyse de performance** (BIP Insights) : suivi et analyse des tendances d'un système de gestion de projets publics.
 - **Suivi-évaluation** (Development Programme M&E) : mesure de l'avancement, des résultats et de l'impact d'un programme de développement.
 
-## Projets
-
-- **Public Investment Intelligence** — [Voir le projet](https://github.com/toncompte/data-portfolio/tree/main/01-public-investment-intelligence)  
-  Priorisation et pilotage d'un portefeuille d'investissements publics (dashboard Power BI, rapport d'analyse).
-
-- **BIP Insights** — [Voir le projet](https://github.com/toncompte/data-portfolio/tree/main/02-bip-insights)  
-  Suivi et analyse des tendances du BIP (dashboard Power BI, rapport d'analyse des écarts).
-
-- **Development Programme M&E** — [Voir le projet](https://github.com/toncompte/data-portfolio/tree/main/03-development-programme-mel)  
-  Mesure de l'avancement, des résultats et de l'impact d'un programme de développement (dashboard de suivi, rapport d'évaluation).
-
 > **Note :** les données utilisées sont des échantillons anonymisés ou des données de démonstration, conformes aux règles de confidentialité.
 
 ## Projets
