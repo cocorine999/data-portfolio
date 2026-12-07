@@ -58,7 +58,7 @@ Concevoir une solution d'analyse et de pilotage de la performance du BIP à part
 ```text
 02-bip-insights/
 ├── README.md
-├── data/                  ← échantillons / script de génération
+├── [data/](./data/)                  ← échantillons / script de génération
 ├── sql/                   ← requêtes SQL (extraction, calcul des KPI)
 ├── notebooks/             ← analyse Python / Jupyter
 ├── dashboard/             ← captures Power BI + lien vers version publiée
